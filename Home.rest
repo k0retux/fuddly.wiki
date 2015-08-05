@@ -1,5 +1,5 @@
 |docs|
 
-.. |docs| image:: https://readthedocs.org/projects/fuddly/badge/?version=develop
+.. |docs| image:: https://img.shields.io/badge/docs-develop-brightgreen.svg?style=flat
     :target: https://readthedocs.org/projects/fuddly/?badge=develop
-    :alt: Documentation Status
+    :alt: Documentation
