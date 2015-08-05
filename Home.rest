@@ -1,5 +1,8 @@
+Welcome to fuddly's wiki!
+=========================
+
 |docs|
 
-.. |docs| image:: https://img.shields.io/badge/docs-develop-brightgreen.svg?style=flat
+.. |docs| image:: https://readthedocs.org/projects/fuddly/badge/?version=develop
     :target: https://readthedocs.org/projects/fuddly/?badge=develop
     :alt: Documentation
