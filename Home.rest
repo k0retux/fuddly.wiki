@@ -3,6 +3,17 @@ Welcome to fuddly's wiki!
 
 |docs|
 
+fuddly was presented at SSTIC 2015 (French conference):
+
+   - the `paper`_ provides insights on fuddly's features;
+   - the `presentation`_ gives a quick overview and examples.
+
+.. _paper: sstic2015_paper_
+.. _presentation: sstic2015_presentation_
+
+.. _sstic2015_paper: https://www.sstic.org/media/SSTIC2015/SSTIC-actes/fuddly_fuzzer/SSTIC2015-Article-fuddly_fuzzer-lacombe_2.pdf
+.. _sstic2015_presentation: https://www.sstic.org/media/SSTIC2015/SSTIC-actes/fuddly_fuzzer/SSTIC2015-Slides-fuddly_fuzzer-lacombe_nzK9QBG.pdf
+
 .. |docs| image:: https://readthedocs.org/projects/fuddly/badge/?version=develop
     :target: https://readthedocs.org/projects/fuddly/?badge=develop
     :alt: Documentation
